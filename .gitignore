@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# C++ build artifacts
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
